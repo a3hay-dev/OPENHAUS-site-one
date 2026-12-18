@@ -1,0 +1,6 @@
+{
+  "name": "OPENHAUS",
+  "description": "OPENHAUS — Design your view for better living. An independent residential window discovery platform, glazing knowledge centre, and architectural specification bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
